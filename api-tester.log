@@ -1,0 +1,91 @@
+2026-04-14T08:15:01.139+06:00  INFO 11472 --- [api-tester] [main] a.apitester.ApiTesterApplicationTests    : Starting ApiTesterApplicationTests using Java 21.0.2 with PID 11472 (started by RAZER in C:\Users\RAZER\IdeaProjects\grad-projects\api-tester)
+2026-04-14T08:15:01.153+06:00  INFO 11472 --- [api-tester] [main] a.apitester.ApiTesterApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2026-04-14T08:15:02.530+06:00  INFO 11472 --- [api-tester] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-14T08:15:02.620+06:00  INFO 11472 --- [api-tester] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 76 ms. Found 6 JPA repository interfaces.
+2026-04-14T08:15:03.392+06:00  INFO 11472 --- [api-tester] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-14T08:15:03.522+06:00  INFO 11472 --- [api-tester] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-04-14T08:15:03.576+06:00  INFO 11472 --- [api-tester] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-14T08:15:04.087+06:00  INFO 11472 --- [api-tester] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-14T08:15:04.138+06:00  INFO 11472 --- [api-tester] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-14T08:15:04.377+06:00  INFO 11472 --- [api-tester] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-04-14T08:15:04.379+06:00  INFO 11472 --- [api-tester] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-14T08:15:04.408+06:00  WARN 11472 --- [api-tester] [main] org.hibernate.dialect.Dialect            : HHH000511: The 2.2.224 version for [org.hibernate.dialect.PostgreSQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 12.0.0. Check the community dialects project for available legacy versions.
+2026-04-14T08:15:04.416+06:00  WARN 11472 --- [api-tester] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-14T08:15:05.548+06:00  INFO 11472 --- [api-tester] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-14T08:15:05.621+06:00  INFO 11472 --- [api-tester] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-14T08:15:06.566+06:00  WARN 11472 --- [api-tester] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-14T08:15:06.599+06:00  WARN 11472 --- [api-tester] [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 10939cf6-9ccb-4c16-8688-9d4c9337b395
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-04-14T08:15:06.649+06:00  INFO 11472 --- [api-tester] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-04-14T08:15:07.607+06:00  INFO 11472 --- [api-tester] [main] a.apitester.ApiTesterApplicationTests    : Started ApiTesterApplicationTests in 6.937 seconds (process running for 8.238)
+2026-04-14T08:15:08.226+06:00  INFO 11472 --- [api-tester] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-14T08:15:08.238+06:00  INFO 11472 --- [api-tester] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-14T08:15:08.241+06:00  INFO 11472 --- [api-tester] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-14T08:15:42.682+06:00  INFO 3456 --- [api-tester] [main] a.apitester.ApiTesterApplicationTests    : Starting ApiTesterApplicationTests using Java 21.0.2 with PID 3456 (started by RAZER in C:\Users\RAZER\IdeaProjects\grad-projects\api-tester)
+2026-04-14T08:15:42.684+06:00  INFO 3456 --- [api-tester] [main] a.apitester.ApiTesterApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2026-04-14T08:15:43.976+06:00  INFO 3456 --- [api-tester] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-14T08:15:44.058+06:00  INFO 3456 --- [api-tester] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 73 ms. Found 6 JPA repository interfaces.
+2026-04-14T08:15:44.760+06:00  INFO 3456 --- [api-tester] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-14T08:15:44.863+06:00  INFO 3456 --- [api-tester] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-04-14T08:15:44.905+06:00  INFO 3456 --- [api-tester] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-14T08:15:45.342+06:00  INFO 3456 --- [api-tester] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-14T08:15:45.377+06:00  INFO 3456 --- [api-tester] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-14T08:15:45.563+06:00  INFO 3456 --- [api-tester] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-04-14T08:15:45.564+06:00  INFO 3456 --- [api-tester] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-14T08:15:45.588+06:00  WARN 3456 --- [api-tester] [main] org.hibernate.dialect.Dialect            : HHH000511: The 2.2.224 version for [org.hibernate.dialect.PostgreSQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 12.0.0. Check the community dialects project for available legacy versions.
+2026-04-14T08:15:45.594+06:00  WARN 3456 --- [api-tester] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-14T08:15:46.616+06:00  INFO 3456 --- [api-tester] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-14T08:15:46.678+06:00  INFO 3456 --- [api-tester] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-14T08:15:47.626+06:00  WARN 3456 --- [api-tester] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-14T08:15:47.654+06:00  WARN 3456 --- [api-tester] [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 53b7609a-9676-48d7-9487-776bbf90c9a5
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-04-14T08:15:47.684+06:00  INFO 3456 --- [api-tester] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-04-14T08:15:48.558+06:00  INFO 3456 --- [api-tester] [main] a.apitester.ApiTesterApplicationTests    : Started ApiTesterApplicationTests in 6.283 seconds (process running for 7.528)
+2026-04-14T08:15:49.176+06:00  INFO 3456 --- [api-tester] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-14T08:15:49.193+06:00  INFO 3456 --- [api-tester] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-14T08:15:49.196+06:00  INFO 3456 --- [api-tester] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-14T08:29:55.069+06:00  INFO 6048 --- [api-tester] [restartedMain] a.apitester.ApiTesterApplication         : Starting ApiTesterApplication using Java 21.0.2 with PID 6048 (C:\Users\RAZER\IdeaProjects\grad-projects\api-tester\target\classes started by RAZER in C:\Users\RAZER\IdeaProjects\grad-projects\api-tester)
+2026-04-14T08:29:55.071+06:00  INFO 6048 --- [api-tester] [restartedMain] a.apitester.ApiTesterApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-04-14T08:29:55.120+06:00  INFO 6048 --- [api-tester] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-14T08:29:55.120+06:00  INFO 6048 --- [api-tester] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-14T08:29:56.114+06:00  INFO 6048 --- [api-tester] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-14T08:29:56.190+06:00  INFO 6048 --- [api-tester] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 67 ms. Found 6 JPA repository interfaces.
+2026-04-14T08:29:56.815+06:00  INFO 6048 --- [api-tester] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-14T08:29:56.830+06:00  INFO 6048 --- [api-tester] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-14T08:29:56.830+06:00  INFO 6048 --- [api-tester] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-04-14T08:29:56.973+06:00  INFO 6048 --- [api-tester] [restartedMain] o.a.c.c.C.[.[localhost].[/api-tester]    : Initializing Spring embedded WebApplicationContext
+2026-04-14T08:29:56.973+06:00  INFO 6048 --- [api-tester] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1852 ms
+2026-04-14T08:29:57.186+06:00  INFO 6048 --- [api-tester] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-14T08:29:57.255+06:00  INFO 6048 --- [api-tester] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-04-14T08:29:57.293+06:00  INFO 6048 --- [api-tester] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-14T08:29:57.607+06:00  INFO 6048 --- [api-tester] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-14T08:29:57.638+06:00  INFO 6048 --- [api-tester] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-14T08:29:57.818+06:00  INFO 6048 --- [api-tester] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5e8e5c9d
+2026-04-14T08:29:57.820+06:00  INFO 6048 --- [api-tester] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-14T08:29:57.862+06:00  WARN 6048 --- [api-tester] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-14T08:29:58.916+06:00  INFO 6048 --- [api-tester] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-14T08:29:59.176+06:00  WARN 6048 --- [api-tester] [restartedMain] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-04-14T08:29:59.176+06:00  WARN 6048 --- [api-tester] [restartedMain] o.h.engine.jdbc.spi.SqlExceptionHelper   : constraint "ukhc0u7g5ys8v0vdut6y9swp8kd" of relation "api_collection_documentation" does not exist, skipping
+2026-04-14T08:29:59.236+06:00  INFO 6048 --- [api-tester] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-14T08:29:59.890+06:00  WARN 6048 --- [api-tester] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-14T08:29:59.903+06:00  WARN 6048 --- [api-tester] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: b20230a2-2664-4418-98fa-5df9745750f8
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-04-14T08:29:59.915+06:00  INFO 6048 --- [api-tester] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-04-14T08:30:00.379+06:00  INFO 6048 --- [api-tester] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-04-14T08:30:00.421+06:00  INFO 6048 --- [api-tester] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api-tester'
+2026-04-14T08:30:00.429+06:00  INFO 6048 --- [api-tester] [restartedMain] a.apitester.ApiTesterApplication         : Started ApiTesterApplication in 5.799 seconds (process running for 6.679)
+2026-04-14T08:30:06.852+06:00  INFO 6048 --- [api-tester] [http-nio-8080-exec-1] o.a.c.c.C.[.[localhost].[/api-tester]    : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-14T08:30:06.852+06:00  INFO 6048 --- [api-tester] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-14T08:30:06.854+06:00  INFO 6048 --- [api-tester] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
